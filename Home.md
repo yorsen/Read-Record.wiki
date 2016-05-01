@@ -5,5 +5,6 @@
 1. [那些内存可以回收？](https://github.com/yorsen/Read-Record/issues/2)
 2. [什么时候回收？](https://github.com/yorsen/Read-Record/issues/3)
 3. [如何回收？](https://github.com/yorsen/Read-Record/issues/4)
-## 1.3 [GC日志](https://github.com/yorsen/Read-Record/issues/5)
+
+##1.3 [GC日志](https://github.com/yorsen/Read-Record/issues/5)
 
