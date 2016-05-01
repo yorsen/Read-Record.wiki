@@ -1,0 +1,3 @@
+Welcome to the Read-Record wiki!
+# 一、Java内存
+## 1.1 java [内存区域划分]()
