@@ -6,6 +6,7 @@
 2. [什么时候回收？](https://github.com/yorsen/Read-Record/issues/3)
 3. [如何回收？](https://github.com/yorsen/Read-Record/issues/4)
 
-##1.3 [GC日志](https://github.com/yorsen/Read-Record/issues/5)
-##1.4 [内存分配策略](https://github.com/yorsen/Read-Record/issues/6)
+## 1.3 [GC日志](https://github.com/yorsen/Read-Record/issues/5)
+## 1.4 [内存分配策略](https://github.com/yorsen/Read-Record/issues/6)
+## 1.5 [Sun JDK工具参数](https://github.com/yorsen/Read-Record/issues/7)
 
