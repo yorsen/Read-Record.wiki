@@ -17,4 +17,5 @@
 ## 2.2 [OCP 开放封闭原则](https://github.com/yorsen/Read-Record/issues/new)
 ## 2.3 [LSP Liskov 替换原则](https://github.com/yorsen/Read-Record/issues/new)
 ## 2.4 [DIP 依赖倒置原则](https://github.com/yorsen/Read-Record/issues/new)
+## 2.5 [ISP 接口隔离原则](不应该强迫用户依赖于它们不用的方法)
 
