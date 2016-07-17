@@ -10,3 +10,9 @@
 ## 1.4 [内存分配策略](https://github.com/yorsen/Read-Record/issues/6)
 ## 1.5 [Sun JDK工具参数](https://github.com/yorsen/Read-Record/issues/7)
 
+# 二、敏捷设计
+## 2.1 SRP（单一职责原则）
+1. 就类而言，应当仅有一个引起它变化的原因
+
+## 2.2 [OCP 开放封闭原则]()
+
