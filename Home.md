@@ -16,4 +16,5 @@
 
 ## 2.2 [OCP 开放封闭原则](https://github.com/yorsen/Read-Record/issues/new)
 ## 2.3 [LSP Liskov 替换原则](https://github.com/yorsen/Read-Record/issues/new)
+## 2.4 [DIP 依赖倒置原则](https://github.com/yorsen/Read-Record/issues/new)
 
