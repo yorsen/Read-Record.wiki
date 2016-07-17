@@ -15,5 +15,5 @@
 1. 就类而言，应当仅有一个引起它变化的原因
 
 ## 2.2 [OCP 开放封闭原则](https://github.com/yorsen/Read-Record/issues/new)
-## 2.3 [LSP Liskov 替换原则]()
+## 2.3 [LSP Liskov 替换原则](https://github.com/yorsen/Read-Record/issues/new)
 
